@@ -1,0 +1,7 @@
+#countriesRow .countryCard .card-body{
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+}
+
+
